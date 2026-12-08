@@ -1,0 +1,51 @@
+# Measure
+
+> Hover any element on any page to see its margin, border, padding and size, a flex or grid gap, and where it sits.
+
+Measure is a free Chrome extension that shows any element's CSS box model directly on the page. Each side's value sits on its band, flex and grid gaps are hatched with their pixel values, positioned elements show their offsets to their containing block, and the element's size sits just above it.
+
+## Install
+
+- [Add to Chrome (Chrome Web Store)](https://chromewebstore.google.com/detail/measure/dgikeobpapokgcfcamabaoojiejphnfk): Free, from the Chrome Web Store.
+- [Try it on the site](https://zaydek.github.io/measure/): Click "Try it on this page" to test Measure directly on the landing page (needs a mouse, no install required).
+
+## Features
+
+- Box model on hover: draws margin, border, padding, content area, and outer dimensions directly on any hovered element, with each side's pixel value labeled on its band.
+- Flex and grid gaps: detects and hatches flex and grid row and column gaps with their pixel values.
+- Positioned offsets: shows a positioned element's top, right, bottom, and left offsets relative to its containing block.
+- Live scroll tracking: follows a scroll under a still pointer so whatever moves beneath the cursor is measured right away.
+- Isolated and clean: draws in its own layer unaffected by page styles and leaves nothing behind when turned off.
+
+## How to use it
+
+- Toggle Measure on or off with Option+Shift+M on macOS (Alt+Shift+M on Windows and Linux), or click the toolbar icon. The toolbar icon shows "ON" on an active tab.
+- Hover any element on the page to inspect its margin, border, padding, size, flex or grid gap, and positioned offsets.
+- Press Escape to turn it off; nothing of it stays on the page.
+- Change the keyboard shortcut at `chrome://extensions/shortcuts` (also linked from the extension's Options page).
+- Works on regular web pages; Chrome keeps extensions out of `chrome://` pages and the Chrome Web Store.
+
+## Privacy
+
+Measure runs only on the tab where you turn it on. It collects nothing, stores nothing, and sends nothing anywhere: no account, no analytics, no ads, no remote code, and no network requests. Permissions are limited to `activeTab` and `scripting` with no host permissions.
+
+## Links
+
+- [Website](https://zaydek.github.io/measure/): Overview, real-site examples, and an interactive live demo.
+- [Chrome Web Store](https://chromewebstore.google.com/detail/measure/dgikeobpapokgcfcamabaoojiejphnfk): Free install for Google Chrome.
+- [Changelog](https://zaydek.github.io/measure/changelog.html): What's new in Measure, newest first.
+- [GitHub](https://github.com/zaydek/measure): Public repository, demos, license, and issue tracker.
+- [Privacy Policy](https://github.com/zaydek/measure/blob/main/PRIVACY.md): Exact details on what Measure reads and does not store or send.
+- [License](https://github.com/zaydek/measure/blob/main/LICENSE): Free to install and use; all rights reserved.
+
+## Changelog
+
+### The site · Oct 18, 2026
+- Try Measure on this site before you install it: click Try it on this page.
+
+### Measure 1.0.0 · Oct 18, 2026
+- Measure is on the Chrome Web Store, free.
+- Hover anything on a page to see its margin, border, padding and size drawn right on it.
+- See the gap between items in a row or a grid, and how far a pinned item sits from its edges.
+- Press Option Shift M to turn it on, or Alt Shift M on Windows, and Escape to turn it off.
+- Measure works only on the tab where you turn it on, and it stores and sends nothing.
