@@ -25,6 +25,18 @@ Measure is a free Chrome extension that shows any element's CSS box model direct
 - Change the keyboard shortcut at `chrome://extensions/shortcuts` (also linked from the extension's Options page).
 - Works on regular web pages; Chrome keeps extensions out of `chrome://` pages and the Chrome Web Store.
 
+## SDK
+
+The same overlay ships for your own app as the npm package `@zaydek/measure` (`npm install @zaydek/measure`). Anyone using the app turns it on with Option+Shift+M (Alt+Shift+M on Windows and Linux), hovers any element, and presses Escape to turn it off; it draws nothing until then.
+
+- React: `import { Measure } from "@zaydek/measure/react"`, then render the `Measure` component with `shortcut="Alt+Shift+M"` anywhere in the tree.
+- Vue: `import { measure } from "@zaydek/measure/vue"`, then `app.use(measure, { shortcut: "Alt+Shift+M" })`.
+- Solid: `import { Measure } from "@zaydek/measure/solid"`, then render the `Measure` component with `shortcut="Alt+Shift+M"`.
+- Effect UI: `import { Measure } from "@zaydek/measure/effect-ui"`, then provide `Measure.layer({ shortcut: "Alt+Shift+M" })` to the mount.
+- Plain HTML, no build step: a script tag, `https://unpkg.com/@zaydek/measure` with `data-shortcut="Alt+Shift+M"`.
+- Web component: load `https://unpkg.com/@zaydek/measure/element.js` as a module, then put a `measure-overlay` element with `shortcut="Alt+Shift+M"` in the page.
+- Anything else: `import { attach } from "@zaydek/measure"` and call `attach({ shortcut: "Alt+Shift+M" })`.
+
 ## Privacy
 
 Measure runs only on the tab where you turn it on. It collects nothing, stores nothing, and sends nothing anywhere: no account, no analytics, no ads, no remote code, and no network requests. Permissions are limited to `activeTab` and `scripting` with no host permissions.
@@ -33,12 +45,17 @@ Measure runs only on the tab where you turn it on. It collects nothing, stores n
 
 - [Website](https://zaydek.github.io/measure/): Overview, real-site examples, and an interactive live demo.
 - [Chrome Web Store](https://chromewebstore.google.com/detail/measure/dgikeobpapokgcfcamabaoojiejphnfk): Free install for Google Chrome.
+- [SDK](https://zaydek.github.io/measure/sdk.html): Add Measure to your own app with `@zaydek/measure`, in each framework's own lines.
 - [Changelog](https://zaydek.github.io/measure/changelog.html): What's new in Measure, newest first.
 - [GitHub](https://github.com/zaydek/measure): Public repository, demos, license, and issue tracker.
 - [Privacy Policy](https://github.com/zaydek/measure/blob/main/PRIVACY.md): Exact details on what Measure reads and does not store or send.
 - [License](https://github.com/zaydek/measure/blob/main/LICENSE): Free to install and use; all rights reserved.
 
 ## Changelog
+
+### The site · Dec 15, 2026
+- Add Measure to your own app: the SDK tab shows the lines for React, Vue, Solid, Effect UI and plain HTML.
+- Pick your framework on the SDK tab and try the shortcut in a sample app right on the page.
 
 ### The site · Oct 18, 2026
 - Try Measure on this site before you install it: click Try it on this page.
